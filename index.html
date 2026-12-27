@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#02050a">
+  <meta name="description" content="Kaining Peng studies how the brain is organized, how its regions influence one another, and how they communicate during cognition.">
+  <title>Kaining Peng · Computational Neuroscience</title>
+  <link rel="canonical" href="https://kn-peng.github.io/">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="media/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/cortex.bin" as="fetch" crossorigin>
+  <link rel="preload" href="media/atlas.bin" as="fetch" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body class="deck">
+  <header>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="presentations.html">Presentations</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </header>
+  <main>
+    <div class="movements">
+      <div class="stage" aria-hidden="true"><canvas id="particles"></canvas></div>
+      <section class="scene hero" id="home">
+        <div class="name">
+          <h1>Kaining Peng</h1>
+          <p>Computational Neuroscience</p>
+        </div>
+        <a class="down" href="#about" aria-label="About Kaining Peng">
+          <svg viewBox="0 0 24 26" width="26" height="28" aria-hidden="true"><path d="M12 2v21M4 15l8 8 8-8"/></svg>
+        </a>
+      </section>
+      <section class="scene biography" inert aria-hidden="true" id="about">
+        <div class="bio">
+          <h2>About</h2>
+          <p>I combine model-based and data-driven approaches to study the interplay between brain structure, neural dynamics, and cognition through the lens of large-scale brain networks.</p>
+          <p>I see neural dynamics as the bridge between the brain’s relatively stable anatomical architecture and its remarkable cognitive flexibility. I’m interested in how this architecture gives rise to diverse patterns of neural activity, how these dynamics vary across the cortex, and how they enable the integration of information across timescales. I’m equally curious about how the cognitive demands of different environments might, in turn, shape brain structure and dynamics across populations.</p>
+          <p>In the longer term, I hope to bridge comparative neuroscience and computational psychiatry, exploring how shared and divergent neural mechanisms of cognition across species might inform the understanding and treatment of psychiatric disorders.</p>
+          <div class="actions"><a href="https://scholar.google.com/citations?user=mvtqIuQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="mailto:12332571@mail.sustech.edu.cn">Email</a></div>
+        </div>
+      </section>
+      <section class="scene study" inert aria-hidden="true" id="research">
+        <div class="caption">
+          <p class="venue"><span>01</span>NeurIPS 2025</p>
+          <h2>Brain Atlas</h2>
+          <p class="insight">At what spatial scale can we best distinguish cognitive states? We build atlases from voxelwise fMRI embeddings and test how decoding accuracy varies with resolution.</p>
+          <div class="actions"><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/954729c2c57c32cab97c4f868dbb4d3e-Abstract-Conference.html" target="_blank" rel="noopener">Read paper</a><a href="https://github.com/ncclab-sustech/DCA" target="_blank" rel="noopener">Code</a></div>
+        </div>
+      </section>
+      <section class="scene study" inert aria-hidden="true" id="inference">
+        <div class="caption">
+          <p class="venue"><span>02</span>Nature Methods 2025</p>
+          <h2>Network Inference</h2>
+          <p class="insight">Can resting-state fMRI reveal the effects of cortical stimulation? We virtually perturb a surrogate brain and compare the inferred connectivity with maps derived from cortico-cortical evoked potentials.</p>
+          <div class="actions"><a href="https://doi.org/10.1038/s41592-025-02654-x" target="_blank" rel="noopener">Read paper</a><a href="https://github.com/ncclab-sustech/NPI" target="_blank" rel="noopener">Code</a></div>
+        </div>
+      </section>
+      <section class="scene study" inert aria-hidden="true" id="analysis">
+        <div class="caption">
+          <p class="venue"><span>03</span>PNAS 2026</p>
+          <h2>Network Analysis</h2>
+          <p class="insight">When is long-range integration worth its cost? We trace how brain networks balance communication cost and efficiency as cognitive demands change.</p>
+          <div class="actions"><a href="https://doi.org/10.1073/pnas.2612026123" target="_blank" rel="noopener">Read paper</a><a href="https://github.com/ncclab-sustech/Dynamic-Cost-Efficiency-Tradeoff" target="_blank" rel="noopener">Code</a></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <div class="sr" id="chapter-name" aria-live="polite"></div>
+  <div id="status" role="status"></div>
+</body>
+</html>
